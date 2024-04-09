@@ -1,21 +1,3 @@
-## Referências
-
-[[[Introdução à POO com JS] Aula 01 - Apresentação do Curso](https://www.youtube.com/watch?v=KNZQsRXJPgY&list=PLjbgOM5FYMGijPskfY-dF4uR_vpQDjRk9)](https://www.youtube.com/watch?v=KNZQsRXJPgY&list=PLjbgOM5FYMGijPskfY-dF4uR_vpQDjRk9)
-
-[[CURSO DE JAVASCRIPT ORIENTADO A OBJETOS - 01 - CONFIGURANDO O AMBIENTE](https://www.youtube.com/watch?v=PvtXgF_rx5g&list=PLTULYczsbNmoLrNyVESgaqJTxMUEPl9Gv)](https://www.youtube.com/watch?v=PvtXgF_rx5g&list=PLTULYczsbNmoLrNyVESgaqJTxMUEPl9Gv)
-
-[[Introdução à Programação Orientada a Objetos (POO): uma explicação fácil](https://www.youtube.com/watch?v=dXZRgW-X2ls)](https://www.youtube.com/watch?v=dXZRgW-X2ls)
-
-[[Introdução à Programação Orientada a Objetos (POO) Parte 2 - Polimorfismo e Encapsulamento](https://www.youtube.com/watch?v=8VcZkAYygoo)](https://www.youtube.com/watch?v=8VcZkAYygoo)
-
-[[PROGRAMAÇÃO ORIENTADA A OBJETO (POO) - O que é? Entenda](https://www.youtube.com/watch?v=f-aDDLRmugU)](https://www.youtube.com/watch?v=f-aDDLRmugU)
-
-[[APRENDA o que é ENCAPSULAMENTO (GET e SET)](https://www.youtube.com/watch?v=tqpWrhU4WmM&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=7)](https://www.youtube.com/watch?v=tqpWrhU4WmM&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=7)
-
-[[O que é POLIMORFISMO na programação?](https://www.youtube.com/watch?v=r5phkHHHsA0&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=8)](https://www.youtube.com/watch?v=r5phkHHHsA0&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=8)
-
-[[O QUE É HERANÇA - Programação](https://www.youtube.com/watch?v=kVvidQEiEEU&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=9)](https://www.youtube.com/watch?v=kVvidQEiEEU&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=9)
-
 ## Fundamentos e Práticas da Programação Orientada a Objetos (POO) em JavaScript
 
 1. **Programação Orientada a Objetos (POO):**
@@ -192,3 +174,20 @@ Em resumo, a POO é uma abordagem poderosa para desenvolver software, que oferec
         - Estrutura organizacional do sistema para criar sistemas escaláveis e robustos.
     
     A exploração desses tópicos pode aprofundar seus conhecimentos em POO e torná-lo um desenvolvedor mais habilidoso. A prática constante e a aplicação dos conceitos em projetos reais são essenciais para consolidar sua compreensão e habilidades.
+
+## Referências
+[Introdução à POO com JS Aula 01 - Apresentação do Curso](https://www.youtube.com/watch?v=KNZQsRXJPgY&list=PLjbgOM5FYMGijPskfY-dF4uR_vpQDjRk9)
+
+[CURSO DE JAVASCRIPT ORIENTADO A OBJETOS - 01 - CONFIGURANDO O AMBIENTE](https://www.youtube.com/watch?v=PvtXgF_rx5g&list=PLTULYczsbNmoLrNyVESgaqJTxMUEPl9Gv)
+
+[Introdução à Programação Orientada a Objetos (POO): uma explicação fácil](https://www.youtube.com/watch?v=dXZRgW-X2ls)
+
+[Introdução à Programação Orientada a Objetos (POO) Parte 2 - Polimorfismo e Encapsulamento](https://www.youtube.com/watch?v=8VcZkAYygoo)
+
+[PROGRAMAÇÃO ORIENTADA A OBJETO (POO) - O que é? Entenda](https://www.youtube.com/watch?v=f-aDDLRmugU)
+
+[APRENDA o que é ENCAPSULAMENTO (GET e SET)](https://www.youtube.com/watch?v=tqpWrhU4WmM&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=7)
+
+[O que é POLIMORFISMO na programação?](https://www.youtube.com/watch?v=r5phkHHHsA0&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=8)
+
+[O QUE É HERANÇA - Programação](https://www.youtube.com/watch?v=kVvidQEiEEU&list=PLfdDa19nz5Sp06dh3857U8NHWYM19cuFK&index=9)
